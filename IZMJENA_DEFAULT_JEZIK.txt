@@ -1,0 +1,9 @@
+Izmjena default jezika
+
+Default jezik pri učitavanju stranice postavljen je na engleski.
+
+Promijenjeno:
+- index.html: <html lang="en">
+- index.html: EN opcija u izborniku jezika postavljena je kao selected
+- assets/app.js: početni jezik postavljen je na en
+- assets/app.js: applyLang('en') pri učitavanju stranice

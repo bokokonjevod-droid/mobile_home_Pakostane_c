@@ -1,0 +1,10 @@
+Izmjena lokacije na karti
+
+Google Maps link i ugrađena karta postavljeni su na koordinate:
+43.911144, 15.498662
+
+Otvaranje veće karte:
+https://www.google.com/maps/search/?api=1&query=43.911144,15.498662
+
+Ugrađena karta:
+https://www.google.com/maps?q=43.911144,15.498662&z=16&output=embed
